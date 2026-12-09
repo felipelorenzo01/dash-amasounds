@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-09",
  "source": "Shotgun · exportação de pedidos válidos",
  "orders": [
   {
@@ -144,6 +144,62 @@
    "face": 30.0,
    "paid": 33.75,
    "src": "amaxtus",
+   "ch": "website"
+  },
+  {
+   "d": "2026-11-27",
+   "t": 1,
+   "face": 30.0,
+   "paid": 33.75,
+   "src": "amaxtus",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-02",
+   "t": 2,
+   "face": 60.0,
+   "paid": 67.5,
+   "src": "ads",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-02",
+   "t": 1,
+   "face": 30.0,
+   "paid": 33.75,
+   "src": "amaxtus",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-06",
+   "t": 1,
+   "face": 30.0,
+   "paid": 33.75,
+   "src": "ads",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-07",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "ads",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-08",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "ads",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-08",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "ads",
    "ch": "website"
   }
  ]
