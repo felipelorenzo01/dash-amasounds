@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "source": "Shotgun · exportação de pedidos válidos",
  "orders": [
   {
@@ -200,6 +200,102 @@
    "face": 35.0,
    "paid": 39.38,
    "src": "ads",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-09",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "amaxtus",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-09",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "direct",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-09",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "direct",
+   "ch": "app"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "direct",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 2,
+   "face": 70.0,
+   "paid": 78.76,
+   "src": "edmtrain",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 2,
+   "face": 70.0,
+   "paid": 78.76,
+   "src": "ig",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "promoter-8376",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "direct",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 2,
+   "face": 70.0,
+   "paid": 78.76,
+   "src": "amaxtus",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "instagram.com",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 4,
+   "face": 106.67,
+   "paid": 120.0,
+   "src": "amaxtus",
+   "ch": "website"
+  },
+  {
+   "d": "2026-12-10",
+   "t": 1,
+   "face": 35.0,
+   "paid": 39.38,
+   "src": "linktr.ee",
    "ch": "website"
   }
  ]
